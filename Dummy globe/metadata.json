@@ -1,0 +1,9 @@
+{
+  "name": "GeoSphere AI - Gesture Controlled WebGIS",
+  "description": "A next-generation WebGIS application featuring a 3D interactive globe controlled by hand gestures and powered by Gemini AI for intelligent location analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
